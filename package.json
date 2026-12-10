@@ -1,0 +1,12 @@
+{
+  "name": "front-lab",
+  "private": true,
+  "type": "module",
+  "description": "Catalog of frontend-roulette builds, deployed to Cloudflare Pages.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "thumbs": "node scripts/thumbs.mjs",
+    "preview": "node scripts/build.mjs && python3 -m http.server 5180 -d dist"
+  },
+  "engines": { "node": ">=20" }
+}

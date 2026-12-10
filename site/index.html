@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Front Lab · Robinson Ochoa</title>
+  <meta name="description" content="Small websites built against random frontend-roulette briefs: fictional clients, one goal, one twist each. By Robinson Ochoa.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0a1f26" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@600;700;800&family=Figtree:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/catalog.css">
+  <script>
+    /* Theme before first paint, same logic and key as robinsk8a.com. */
+    (function () {
+      try {
+        var saved = localStorage.getItem('r8-theme');
+        var light = saved ? saved === 'light' : window.matchMedia('(prefers-color-scheme: light)').matches;
+        document.documentElement.setAttribute('data-theme', light ? 'light' : 'dark');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#catalog">Skip to the builds</a>
+
+  <nav class="top" aria-label="Site">
+    <a class="brand" href="/" aria-label="Front Lab, all builds">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="var(--logo-bg)"/><text x="32" y="43" text-anchor="middle" font-family="Georgia,serif" font-size="30" font-weight="700" fill="var(--primary)">8a</text></svg>
+      <span>Front Lab</span>
+    </a>
+    <button class="theme" type="button" aria-label="Switch to light theme" data-theme-toggle>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 7a5 5 0 0 0 0 10z" class="theme__half"/></svg>
+    </button>
+  </nav>
+
+  <header class="intro">
+    <h1>Random brief in, <em>small website</em> out.</h1>
+    <p class="intro__lede">
+      Each build starts from a frontend-roulette spin: a fictional client, a goal and one twist.
+      Plain HTML, CSS and a little JavaScript, every time.
+    </p>
+    <p class="intro__count"><span><!-- COUNT --></span> builds and counting</p>
+  </header>
+
+  <main id="catalog" class="board">
+    <ol class="grid" reversed>
+<!-- CATALOG -->
+    </ol>
+  </main>
+
+  <footer class="foot">
+    <p>All clients are fictional. Built for practice by <a href="https://robinsk8a.com">Robinson Ochoa</a>.</p>
+  </footer>
+
+  <script src="/theme.js"></script>
+</body>
+</html>

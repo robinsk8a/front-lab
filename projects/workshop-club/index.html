@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Workshop Club · Specialty coffee for people who ignore the rulebook</title>
+  <meta name="description" content="Workshop Club is a members-only specialty coffee importer. Rare lots from 41 countries, a community in 36 cities, and entry by recommendation only.">
+  <meta name="theme-color" content="#161616">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Young+Serif:wght@400&family=Molengo:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Icon sprite (outline icons) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12 20 3M16 7l3 3M14 9l2 2"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+      <symbol id="i-box" viewBox="0 0 24 24"><path d="m3 7 9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 8 9 6 9-6"/></symbol>
+      <symbol id="i-cup" viewBox="0 0 24 24"><path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5zM16 10h2a2.5 2.5 0 0 1 0 5h-2M8 3v3M12 3v3"/></symbol>
+      <symbol id="i-press" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- 1 · NAVIGATION BAR (masthead) -->
+  <header class="masthead">
+    <div class="wrap">
+      <div class="masthead__meta">
+        <span>No. 62 · Members’ edition</span>
+        <span class="masthead__cities">London · Nairobi · Medellín · Kyoto</span>
+        <span>Est. 1962</span>
+      </div>
+      <a class="logo" href="#top" aria-label="Workshop Club, home">
+        <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="24" cy="24" r="6" fill="currentColor"/><circle cx="24" cy="9" r="2.5" fill="currentColor"/><circle cx="39" cy="24" r="2.5" fill="currentColor"/><circle cx="24" cy="39" r="2.5" fill="currentColor"/><circle cx="9" cy="24" r="2.5" fill="currentColor"/></svg>
+        <span class="logo__word">Workshop Club</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <ul>
+          <li><a href="#benefits">Membership</a></li>
+          <li><a href="#recommendations">Recommendations</a></li>
+          <li><a href="#dispatches">Dispatches</a></li>
+          <li><a href="#press">Press desk</a></li>
+          <li><a class="nav__join" href="#join">Request invitation</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <span id="top"></span>
+
+    <!-- 2 · HERO (media-first) -->
+    <section class="hero mesh" aria-labelledby="hero-title">
+      <div class="wrap grid">
+        <div class="hero__media">
+          <svg viewBox="0 0 480 560" role="img" aria-label="Illustration: a steaming coffee cup in front of a globe, circled by dots">
+            <rect x="12" y="12" width="456" height="536" rx="228" fill="#242424" stroke="#ebebeb" stroke-width="6"/>
+            <g fill="none" stroke="#beafd8" stroke-width="4">
+              <circle cx="240" cy="205" r="104"/>
+              <ellipse cx="240" cy="205" rx="44" ry="104"/>
+              <path d="M136 205h208M158 150h164M158 260h164"/>
+            </g>
+            <g fill="#d0c3e9">
+              <circle cx="126" cy="120" r="7"/><circle cx="360" cy="108" r="5"/><circle cx="372" cy="270" r="8"/><circle cx="104" cy="250" r="5"/>
+            </g>
+            <!-- steam dots -->
+            <g fill="#ebebeb">
+              <circle cx="205" cy="318" r="5"/><circle cx="215" cy="296" r="4"/><circle cx="203" cy="276" r="3"/>
+              <circle cx="262" cy="320" r="5"/><circle cx="252" cy="298" r="4"/><circle cx="264" cy="278" r="3"/>
+            </g>
+            <!-- cup -->
+            <path d="M140 352h200v56a100 100 0 0 1-100 100 100 100 0 0 1-100-100z" fill="#9fab81" stroke="#ebebeb" stroke-width="6" stroke-linejoin="round"/>
+            <path d="M340 372h26a36 36 0 0 1 0 72h-34" fill="none" stroke="#ebebeb" stroke-width="6" stroke-linecap="round"/>
+            <ellipse cx="240" cy="352" rx="100" ry="16" fill="#161616" stroke="#ebebeb" stroke-width="6"/>
+            <!-- label dots on cup -->
+            <g fill="#161616"><circle cx="200" cy="420" r="6"/><circle cx="240" cy="420" r="6"/><circle cx="280" cy="420" r="6"/><circle cx="220" cy="452" r="6"/><circle cx="260" cy="452" r="6"/></g>
+            <!-- saucer -->
+            <ellipse cx="240" cy="516" rx="130" ry="14" fill="#161616" stroke="#ebebeb" stroke-width="6"/>
+          </svg>
+        </div>
+        <div class="hero__text">
+          <p class="eyebrow">By recommendation only · Since 1962</p>
+          <h1 id="hero-title">Coffee for people who ignore the rulebook.</h1>
+          <p class="lede">Rare lots from forty-one countries, delivered to a members’ club that meets in thirty-six cities. Somebody vouched for you. We’ve been expecting you, Mr&nbsp;&amp;&nbsp;Ms&nbsp;Reader.</p>
+          <div class="actions">
+            <a class="btn" href="#join">Claim your invitation <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--ghost" href="#benefits">What members get</a>
+          </div>
+          <p class="fine">Applications are reviewed within two working days. Discretion assured.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · TESTIMONIALS (grid) -->
+    <section class="section" id="recommendations" aria-labelledby="rec-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">Recommendations</p>
+          <h2 id="rec-title">Vouched for, in writing.</h2>
+          <p class="muted">Every member arrives on a friend’s word. Here is what the friends say.</p>
+        </header>
+        <div class="grid cards">
+          <figure class="quote">
+            <svg class="quote__mark" viewBox="0 0 40 28" aria-hidden="true"><circle cx="9" cy="9" r="7"/><circle cx="29" cy="9" r="7"/></svg>
+            <blockquote><p>I was told to try one cup. Eleven years on, I still haven’t found the exit.</p></blockquote>
+            <figcaption><strong>Imogen Hartley</strong><span>Food editor, London</span></figcaption>
+          </figure>
+          <figure class="quote">
+            <svg class="quote__mark" viewBox="0 0 40 28" aria-hidden="true"><circle cx="9" cy="9" r="7"/><circle cx="29" cy="9" r="7"/></svg>
+            <blockquote><p>Dry, discreet, faintly dangerous. The Nairobi lot arrived before the rumour did.</p></blockquote>
+            <figcaption><strong>Tomás Reyes</strong><span>Features writer, Madrid</span></figcaption>
+          </figure>
+          <figure class="quote">
+            <svg class="quote__mark" viewBox="0 0 40 28" aria-hidden="true"><circle cx="9" cy="9" r="7"/><circle cx="29" cy="9" r="7"/></svg>
+            <blockquote><p>They sent a dossier on a washed Gesha. I filed it under literature.</p></blockquote>
+            <figcaption><strong>Priya Nair</strong><span>Travel correspondent, Mumbai</span></figcaption>
+          </figure>
+        </div>
+        <p class="aside-line"><svg class="ico" aria-hidden="true"><use href="#i-key"/></svg> Each member may vouch for two guests a year. Choose wisely.</p>
+      </div>
+    </section>
+
+    <!-- 4 · BLOG / NEWS CARDS (grid) -->
+    <section class="section section--surface dots" id="dispatches" aria-labelledby="dis-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">The Dispatch</p>
+          <h2 id="dis-title">Reports from the field. Unclassified, mostly.</h2>
+        </header>
+        <div class="grid cards">
+          <article class="card">
+            <svg class="card__art" viewBox="0 0 320 200" role="img" aria-label="Illustration: a coffee sack with a stamp">
+              <rect width="320" height="200" fill="#161616"/>
+              <path d="M110 40h100l22 36v92a12 12 0 0 1-12 12H100a12 12 0 0 1-12-12V76z" fill="#9fab81" stroke="#ebebeb" stroke-width="5" stroke-linejoin="round"/>
+              <path d="M110 40c20 12 80 12 100 0" fill="none" stroke="#ebebeb" stroke-width="5"/>
+              <circle cx="160" cy="118" r="30" fill="none" stroke="#161616" stroke-width="5"/>
+              <circle cx="160" cy="118" r="8" fill="#161616"/>
+              <g fill="#beafd8"><circle cx="40" cy="40" r="5"/><circle cx="276" cy="52" r="7"/><circle cx="270" cy="150" r="4"/></g>
+            </svg>
+            <div class="card__body">
+              <p class="meta">Sourcing · 6 min</p>
+              <h3>Why the Kenyan auction was moved at midnight</h3>
+              <p class="muted">A tip, a telegram and a lot of very early flights.</p>
+              <a class="more" href="#dispatches">Read the dispatch <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="card">
+            <svg class="card__art" viewBox="0 0 320 200" role="img" aria-label="Illustration: a roasting drum">
+              <rect width="320" height="200" fill="#161616"/>
+              <rect x="70" y="50" width="180" height="110" rx="55" fill="#beafd8" stroke="#ebebeb" stroke-width="5"/>
+              <g fill="#161616"><circle cx="120" cy="105" r="7"/><circle cx="160" cy="85" r="7"/><circle cx="160" cy="125" r="7"/><circle cx="200" cy="105" r="7"/></g>
+              <path d="M250 105h40M30 105h40" stroke="#ebebeb" stroke-width="5" stroke-linecap="round"/>
+              <g fill="#9fab81"><circle cx="150" cy="30" r="5"/><circle cx="170" cy="20" r="4"/></g>
+            </svg>
+            <div class="card__body">
+              <p class="meta">Craft · 8 min</p>
+              <h3>A licence to roast: inside the Lisbon workshop</h3>
+              <p class="muted">Forty kilos, one drum, and a head roaster who answers to no one.</p>
+              <a class="more" href="#dispatches">Read the dispatch <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="card">
+            <svg class="card__art" viewBox="0 0 320 200" role="img" aria-label="Illustration: a hand grinder">
+              <rect width="320" height="200" fill="#161616"/>
+              <path d="M120 40h80l-14 50h-52z" fill="#9d91b3" stroke="#ebebeb" stroke-width="5" stroke-linejoin="round"/>
+              <rect x="110" y="90" width="100" height="70" rx="14" fill="#d0c3e9" stroke="#ebebeb" stroke-width="5"/>
+              <path d="M160 40V22h46" fill="none" stroke="#ebebeb" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="212" cy="22" r="8" fill="#9fab81" stroke="#ebebeb" stroke-width="4"/>
+              <circle cx="160" cy="125" r="12" fill="#161616"/>
+            </svg>
+            <div class="card__body">
+              <p class="meta">Guides · 4 min</p>
+              <h3>The member’s guide to grinding in a hurry</h3>
+              <p class="muted">Seven seconds, one grinder, and the villain’s kettle at 93°C.</p>
+              <a class="more" href="#dispatches">Read the dispatch <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · CONTENT BLOCK (sidebar) · break operator: sidebar reordered before the heading -->
+    <section class="section" id="benefits" aria-labelledby="ben-title">
+      <div class="wrap grid split">
+        <aside class="sidebar" aria-label="The club in numbers">
+          <svg class="sidebar__art" viewBox="0 0 320 320" role="img" aria-label="Illustration: a passport stamped with dots and a globe">
+            <rect x="40" y="20" width="240" height="280" rx="40" fill="#242424" stroke="#ebebeb" stroke-width="5"/>
+            <g fill="none" stroke="#beafd8" stroke-width="4"><circle cx="160" cy="130" r="58"/><ellipse cx="160" cy="130" rx="24" ry="58"/><path d="M102 130h116"/></g>
+            <circle cx="160" cy="230" r="26" fill="none" stroke="#9fab81" stroke-width="5" stroke-dasharray="3 9" stroke-linecap="round"/>
+            <circle cx="160" cy="230" r="7" fill="#9fab81"/>
+          </svg>
+          <dl class="stats meta">
+            <div><dt>Members</dt><dd>12,400</dd></div>
+            <div><dt>Chapters</dt><dd>36</dd></div>
+            <div><dt>Origins</dt><dd>41</dd></div>
+            <div><dt>Introductions this year</dt><dd>3,180</dd></div>
+          </dl>
+        </aside>
+        <div class="split__main">
+          <p class="eyebrow">Membership</p>
+          <h2 id="ben-title">Your licence to drink well. Valid worldwide.</h2>
+          <p class="lede">A club is only as good as the company it keeps. Ours spans thirty-six cities, forty-one origins and one shared opinion about instant coffee.</p>
+          <ul class="benefits">
+            <li><svg class="ico ico--lg" aria-hidden="true"><use href="#i-box"/></svg><div><h3>The quarterly parcel</h3><p>Three rare lots in plain brown paper. Unmarked, unmissable.</p></div></li>
+            <li><svg class="ico ico--lg" aria-hidden="true"><use href="#i-key"/></svg><div><h3>Two introductions a year</h3><p>Open the door for friends. Keep an eye on who walks through it.</p></div></li>
+            <li><svg class="ico ico--lg" aria-hidden="true"><use href="#i-globe"/></svg><div><h3>A chapter in your city</h3><p>Cuppings, dinners and the occasional disreputable breakfast.</p></div></li>
+            <li><svg class="ico ico--lg" aria-hidden="true"><use href="#i-cup"/></svg><div><h3>First refusal</h3><p>Micro-lots reach members 72 hours before anyone else.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 · CTA BAND (centred) -->
+    <section class="cta mesh" aria-labelledby="cta-title">
+      <div class="wrap cta__inner">
+        <p class="eyebrow">Your invitation awaits</p>
+        <h2 id="cta-title">A friend has vouched for you. Try not to embarrass them.</h2>
+        <p class="lede">Takes one minute. No cheque books, no secret handshake. There is one catch: you will develop opinions about water temperature.</p>
+        <a class="btn btn--lg" href="#join">Request your invitation <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </section>
+
+    <!-- 7 · LOGO STRIP -->
+    <section class="strip" id="press" aria-labelledby="press-title">
+      <div class="wrap">
+        <h2 id="press-title" class="strip__title">As whispered in</h2>
+        <ul class="strip__logos" aria-label="Publications (fictional)">
+          <li>The Daily Ledger</li>
+          <li>Meridian Review</li>
+          <li>Pall Mall Post</li>
+          <li>Courier &amp; Cup</li>
+          <li>The Quarterly Bean</li>
+        </ul>
+        <p class="fine"><svg class="ico" aria-hidden="true"><use href="#i-press"/></svg> Journalists: the press desk answers directly. Off the record, naturally.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8 · FOOTER (fat) -->
+  <footer class="footer" id="join">
+    <div class="wrap grid footer__grid">
+      <div class="footer__brand">
+        <a class="logo logo--left" href="#top" aria-label="Workshop Club, back to top">
+          <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="24" cy="24" r="6" fill="currentColor"/><circle cx="24" cy="9" r="2.5" fill="currentColor"/><circle cx="39" cy="24" r="2.5" fill="currentColor"/><circle cx="24" cy="39" r="2.5" fill="currentColor"/><circle cx="9" cy="24" r="2.5" fill="currentColor"/></svg>
+          <span class="logo__word">Workshop Club</span>
+        </a>
+        <p class="muted">The specialty coffee importer that ignores the rulebook.</p>
+      </div>
+
+      <form class="signup" id="signup" novalidate>
+        <h2>Request your invitation</h2>
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="ref">Who sent you?</label>
+          <input id="ref" name="ref" type="text" placeholder="A member’s name, or code name" required>
+        </div>
+        <button class="btn" type="submit">Request invitation <svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg></button>
+        <p class="signup__status" role="status" aria-live="polite"></p>
+      </form>
+
+      <nav class="footer__nav" aria-label="Footer">
+        <div>
+          <h3>The club</h3>
+          <ul><li><a href="#benefits">Membership</a></li><li><a href="#recommendations">Recommendations</a></li><li><a href="#dispatches">The Dispatch</a></li></ul>
+        </div>
+        <div>
+          <h3>The trade</h3>
+          <ul><li><a href="#press">Press desk</a></li><li><a href="#join">Wholesale enquiries</a></li><li><a href="#join">Importers’ code</a></li></ul>
+        </div>
+      </nav>
+
+      <p class="footer__meta meta">© 2026 Workshop Club · Fictional client, made up for practice. Not a real business.</p>
+    </div>
+  </footer>
+</body>
+</html>

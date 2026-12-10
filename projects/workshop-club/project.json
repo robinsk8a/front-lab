@@ -1,0 +1,15 @@
+{
+  "title": "Workshop Club",
+  "seed": "2t5v4r01",
+  "date": "2026-12-01",
+  "summary": "Fictional specialty coffee importer run like a members' club, with 60s spy-film wit.",
+  "niche": "Specialty coffee importer",
+  "goal": "Sign up",
+  "twist": "Dark mode only",
+  "tags": ["coffee", "dark-mode", "membership"],
+  "harmony": "complementary",
+  "theme": "dark",
+  "accent": "#9fab81",
+  "background": "#161616",
+  "palette": ["#161616", "#242424", "#ebebeb", "#b1b1b1", "#9fab81", "#beafd8", "#9d91b3", "#d0c3e9"]
+}

@@ -1,0 +1,881 @@
+{
+  "seed": "5q6j5l05",
+  "dataVersion": "1",
+  "locked": [
+    "client"
+  ],
+  "twist": {
+    "id": "centered",
+    "label": "Everything centered",
+    "tip": "Make rhythm come from spacing and scale, since alignment can't.",
+    "overrides": {
+      "layout.axis": "center"
+    }
+  },
+  "timeBox": {
+    "id": "90m",
+    "label": "90 min",
+    "minutes": 90,
+    "maxSections": 5
+  },
+  "goal": {
+    "id": "event",
+    "label": "Register for an event"
+  },
+  "personality": {
+    "archetype": {
+      "id": "hero",
+      "label": "Hero",
+      "drive": "Mastery, achievement"
+    },
+    "tone": {
+      "funnySerious": -1,
+      "formalCasual": 1,
+      "respectfulIrreverent": 0,
+      "enthusiasticMatterOfFact": 0
+    },
+    "toneWords": [
+      "funny",
+      "conversational"
+    ]
+  },
+  "client": {
+    "sector": {
+      "id": "food",
+      "label": "Accommodation and food service"
+    },
+    "niche": "neighborhood bakery",
+    "scale": "regional",
+    "audience": "students, who have never heard of the brand",
+    "name": "Electric Sparrow"
+  },
+  "voice": {
+    "usualTone": {
+      "funnySerious": -1,
+      "formalCasual": 1,
+      "respectfulIrreverent": 0,
+      "enthusiasticMatterOfFact": -1
+    },
+    "toneClash": false,
+    "sampleLine": "Hey, welcome to Electric Sparrow, the neighborhood bakery next door."
+  },
+  "palette": {
+    "harmony": "analogous",
+    "baseHue": 276,
+    "chroma": "balanced",
+    "theme": "dark",
+    "neutral": "cool",
+    "accentCount": 3,
+    "roles": [
+      {
+        "role": "background",
+        "hex": "#12161c",
+        "oklch": {
+          "l": 0.1988,
+          "c": 0.0136,
+          "h": 258.4
+        },
+        "css": "oklch(19.9% 0.014 258.4)"
+      },
+      {
+        "role": "surface",
+        "hex": "#20242b",
+        "oklch": {
+          "l": 0.2593,
+          "c": 0.0144,
+          "h": 261.7
+        },
+        "css": "oklch(25.9% 0.014 261.7)"
+      },
+      {
+        "role": "text",
+        "hex": "#e5ecf5",
+        "oklch": {
+          "l": 0.9404,
+          "c": 0.0143,
+          "h": 254.6
+        },
+        "css": "oklch(94% 0.014 254.6)"
+      },
+      {
+        "role": "mutedText",
+        "hex": "#abb2ba",
+        "oklch": {
+          "l": 0.7605,
+          "c": 0.0139,
+          "h": 251.6
+        },
+        "css": "oklch(76% 0.014 251.6)"
+      },
+      {
+        "role": "primary",
+        "hex": "#909def",
+        "oklch": {
+          "l": 0.7189,
+          "c": 0.1203,
+          "h": 276.1
+        },
+        "css": "oklch(71.9% 0.12 276.1)"
+      },
+      {
+        "role": "accent",
+        "hex": "#caa3f4",
+        "oklch": {
+          "l": 0.7796,
+          "c": 0.1196,
+          "h": 305.9
+        },
+        "css": "oklch(78% 0.12 305.9)"
+      },
+      {
+        "role": "accent2",
+        "hex": "#609ed4",
+        "oklch": {
+          "l": 0.6794,
+          "c": 0.1029,
+          "h": 246.3
+        },
+        "css": "oklch(67.9% 0.103 246.3)"
+      },
+      {
+        "role": "accent3",
+        "hex": "#f8b0e5",
+        "oklch": {
+          "l": 0.8409,
+          "c": 0.1073,
+          "h": 336.5
+        },
+        "css": "oklch(84.1% 0.107 336.5)"
+      },
+      {
+        "role": "border",
+        "hex": "#5e646b",
+        "oklch": {
+          "l": 0.5004,
+          "c": 0.0134,
+          "h": 252.2
+        },
+        "css": "oklch(50% 0.013 252.2)"
+      }
+    ],
+    "contrast": [
+      {
+        "foreground": "text",
+        "background": "background",
+        "ratio": 15.25,
+        "aa": true,
+        "large": true
+      },
+      {
+        "foreground": "text",
+        "background": "surface",
+        "ratio": 13.09,
+        "aa": true,
+        "large": true
+      },
+      {
+        "foreground": "mutedText",
+        "background": "background",
+        "ratio": 8.48,
+        "aa": true,
+        "large": true
+      },
+      {
+        "foreground": "primary",
+        "background": "background",
+        "ratio": 7.13,
+        "aa": true,
+        "large": true
+      },
+      {
+        "foreground": "accent",
+        "background": "background",
+        "ratio": 8.69,
+        "aa": true,
+        "large": true
+      },
+      {
+        "foreground": "accent2",
+        "background": "background",
+        "ratio": 6.34,
+        "aa": true,
+        "large": true
+      },
+      {
+        "foreground": "accent3",
+        "background": "background",
+        "ratio": 10.66,
+        "aa": true,
+        "large": true
+      },
+      {
+        "foreground": "border",
+        "background": "background",
+        "ratio": 3.03,
+        "aa": false,
+        "large": true
+      }
+    ]
+  },
+  "type": {
+    "strategy": "classification-contrast",
+    "headingFamily": "Kalnia",
+    "headingCategory": "serif",
+    "bodyFamily": "Instrument Sans",
+    "bodyCategory": "sans-serif",
+    "scaleRatio": 1.333,
+    "headingWeight": 400,
+    "headingCase": "upper",
+    "tracking": "normal",
+    "load": [
+      {
+        "family": "Kalnia",
+        "weights": [
+          400
+        ]
+      },
+      {
+        "family": "Instrument Sans",
+        "weights": [
+          400,
+          700
+        ]
+      }
+    ]
+  },
+  "shape": {
+    "radius": "round",
+    "border": "hairline",
+    "depth": "hard-offset",
+    "motif": "lines",
+    "imagery": "photography",
+    "icons": "outline",
+    "texture": "none"
+  },
+  "layout": {
+    "timeBox": {
+      "id": "90m",
+      "label": "90 min",
+      "minutes": 90,
+      "maxSections": 5
+    },
+    "archetype": {
+      "id": "event",
+      "label": "Event / launch"
+    },
+    "grid": {
+      "type": "hierarchical",
+      "columns": 4,
+      "ratio": null,
+      "rows": 0,
+      "gutter": "wide",
+      "margin": "wide",
+      "axis": "center",
+      "tracks": [
+        244,
+        244,
+        244,
+        244
+      ]
+    },
+    "gridLabel": "4-column hierarchical, wide margins, wide gutters, center axis",
+    "density": "normal",
+    "breakOperators": [
+      "reorder",
+      "repeat"
+    ],
+    "width": 1440,
+    "height": 5380,
+    "sections": [
+      {
+        "type": "nav",
+        "name": "Navigation bar",
+        "variant": "hidden",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 72
+        },
+        "regions": [
+          {
+            "role": "logo",
+            "rect": {
+              "x": 160,
+              "y": 20,
+              "w": 120,
+              "h": 32
+            }
+          },
+          {
+            "role": "nav",
+            "rect": {
+              "x": 1072,
+              "y": 16,
+              "w": 56,
+              "h": 40
+            },
+            "note": "menu"
+          },
+          {
+            "role": "cta",
+            "rect": {
+              "x": 1152,
+              "y": 16,
+              "w": 128,
+              "h": 40
+            },
+            "note": "primary"
+          }
+        ],
+        "stretch": false
+      },
+      {
+        "type": "hero",
+        "name": "Hero",
+        "variant": "bleed",
+        "rect": {
+          "x": 0,
+          "y": 72,
+          "w": 1440,
+          "h": 1012
+        },
+        "regions": [
+          {
+            "role": "heading",
+            "rect": {
+              "x": 160,
+              "y": 152,
+              "w": 672,
+              "h": 140
+            },
+            "level": 1
+          },
+          {
+            "role": "body",
+            "rect": {
+              "x": 160,
+              "y": 316,
+              "w": 560,
+              "h": 88
+            }
+          },
+          {
+            "role": "cta",
+            "rect": {
+              "x": 160,
+              "y": 428,
+              "w": 160,
+              "h": 48
+            },
+            "note": "primary"
+          },
+          {
+            "role": "media",
+            "rect": {
+              "x": 0,
+              "y": 524,
+              "w": 1440,
+              "h": 480
+            },
+            "note": "full-bleed"
+          }
+        ],
+        "stretch": false
+      },
+      {
+        "type": "team",
+        "name": "Team",
+        "variant": "grid",
+        "rect": {
+          "x": 0,
+          "y": 1084,
+          "w": 1440,
+          "h": 784
+        },
+        "regions": [
+          {
+            "role": "heading",
+            "rect": {
+              "x": 400,
+              "y": 1164,
+              "w": 640,
+              "h": 56
+            },
+            "level": 2
+          },
+          {
+            "role": "card",
+            "rect": {
+              "x": 160,
+              "y": 1260,
+              "w": 244,
+              "h": 240
+            }
+          },
+          {
+            "role": "card",
+            "rect": {
+              "x": 452,
+              "y": 1260,
+              "w": 244,
+              "h": 240
+            }
+          },
+          {
+            "role": "card",
+            "rect": {
+              "x": 744,
+              "y": 1260,
+              "w": 244,
+              "h": 240
+            }
+          },
+          {
+            "role": "card",
+            "rect": {
+              "x": 1036,
+              "y": 1260,
+              "w": 244,
+              "h": 240
+            }
+          },
+          {
+            "role": "card",
+            "rect": {
+              "x": 160,
+              "y": 1548,
+              "w": 244,
+              "h": 240
+            }
+          },
+          {
+            "role": "card",
+            "rect": {
+              "x": 452,
+              "y": 1548,
+              "w": 244,
+              "h": 240
+            }
+          },
+          {
+            "role": "card",
+            "rect": {
+              "x": 744,
+              "y": 1548,
+              "w": 244,
+              "h": 240
+            }
+          },
+          {
+            "role": "card",
+            "rect": {
+              "x": 1036,
+              "y": 1548,
+              "w": 244,
+              "h": 240
+            }
+          }
+        ],
+        "stretch": false
+      },
+      {
+        "type": "stats",
+        "name": "Stats band",
+        "variant": "row",
+        "rect": {
+          "x": 0,
+          "y": 1868,
+          "w": 1440,
+          "h": 376
+        },
+        "regions": [
+          {
+            "role": "heading",
+            "rect": {
+              "x": 400,
+              "y": 1948,
+              "w": 640,
+              "h": 56
+            },
+            "level": 2
+          },
+          {
+            "role": "stat",
+            "rect": {
+              "x": 160,
+              "y": 2044,
+              "w": 341,
+              "h": 120
+            }
+          },
+          {
+            "role": "stat",
+            "rect": {
+              "x": 549,
+              "y": 2044,
+              "w": 341,
+              "h": 120
+            }
+          },
+          {
+            "role": "stat",
+            "rect": {
+              "x": 938,
+              "y": 2044,
+              "w": 341,
+              "h": 120
+            }
+          }
+        ],
+        "stretch": false
+      },
+      {
+        "type": "timeline",
+        "name": "Timeline",
+        "variant": "horizontal",
+        "rect": {
+          "x": 0,
+          "y": 2244,
+          "w": 1440,
+          "h": 416
+        },
+        "regions": [
+          {
+            "role": "heading",
+            "rect": {
+              "x": 400,
+              "y": 2324,
+              "w": 640,
+              "h": 56
+            },
+            "level": 2
+          },
+          {
+            "role": "list",
+            "rect": {
+              "x": 160,
+              "y": 2420,
+              "w": 244,
+              "h": 160
+            },
+            "note": "dated item"
+          },
+          {
+            "role": "list",
+            "rect": {
+              "x": 452,
+              "y": 2420,
+              "w": 244,
+              "h": 160
+            },
+            "note": "dated item"
+          },
+          {
+            "role": "list",
+            "rect": {
+              "x": 744,
+              "y": 2420,
+              "w": 244,
+              "h": 160
+            },
+            "note": "dated item"
+          },
+          {
+            "role": "list",
+            "rect": {
+              "x": 1036,
+              "y": 2420,
+              "w": 244,
+              "h": 160
+            },
+            "note": "dated item"
+          }
+        ],
+        "stretch": false
+      },
+      {
+        "type": "content",
+        "name": "Content block",
+        "variant": "sidebar",
+        "rect": {
+          "x": 0,
+          "y": 2660,
+          "w": 1440,
+          "h": 548
+        },
+        "regions": [
+          {
+            "role": "heading",
+            "rect": {
+              "x": 160,
+              "y": 2740,
+              "w": 640,
+              "h": 56
+            },
+            "level": 2
+          },
+          {
+            "role": "body",
+            "rect": {
+              "x": 160,
+              "y": 2828,
+              "w": 828,
+              "h": 300
+            }
+          },
+          {
+            "role": "media",
+            "rect": {
+              "x": 1036,
+              "y": 2740,
+              "w": 244,
+              "h": 220
+            }
+          },
+          {
+            "role": "meta",
+            "rect": {
+              "x": 1036,
+              "y": 2984,
+              "w": 244,
+              "h": 56
+            },
+            "note": "sidebar"
+          }
+        ],
+        "stretch": false
+      },
+      {
+        "type": "content",
+        "name": "Content block",
+        "variant": "manuscript",
+        "rect": {
+          "x": 0,
+          "y": 3208,
+          "w": 1440,
+          "h": 568
+        },
+        "regions": [
+          {
+            "role": "heading",
+            "rect": {
+              "x": 340,
+              "y": 3288,
+              "w": 640,
+              "h": 56
+            },
+            "level": 2
+          },
+          {
+            "role": "body",
+            "rect": {
+              "x": 340,
+              "y": 3376,
+              "w": 760,
+              "h": 320
+            }
+          }
+        ],
+        "stretch": true
+      },
+      {
+        "type": "pricing",
+        "name": "Pricing",
+        "variant": "table",
+        "rect": {
+          "x": 0,
+          "y": 3776,
+          "w": 1440,
+          "h": 676
+        },
+        "regions": [
+          {
+            "role": "heading",
+            "rect": {
+              "x": 400,
+              "y": 3856,
+              "w": 640,
+              "h": 56
+            },
+            "level": 2
+          },
+          {
+            "role": "list",
+            "rect": {
+              "x": 160,
+              "y": 3952,
+              "w": 1120,
+              "h": 340
+            },
+            "note": "table"
+          },
+          {
+            "role": "cta",
+            "rect": {
+              "x": 620,
+              "y": 4324,
+              "w": 200,
+              "h": 48
+            },
+            "note": "primary"
+          }
+        ],
+        "stretch": true
+      },
+      {
+        "type": "faq",
+        "name": "FAQ",
+        "variant": "single",
+        "rect": {
+          "x": 0,
+          "y": 4452,
+          "w": 1440,
+          "h": 584
+        },
+        "regions": [
+          {
+            "role": "heading",
+            "rect": {
+              "x": 400,
+              "y": 4532,
+              "w": 640,
+              "h": 56
+            },
+            "level": 2
+          },
+          {
+            "role": "list",
+            "rect": {
+              "x": 328,
+              "y": 4628,
+              "w": 784,
+              "h": 56
+            },
+            "note": "question"
+          },
+          {
+            "role": "list",
+            "rect": {
+              "x": 328,
+              "y": 4696,
+              "w": 784,
+              "h": 56
+            },
+            "note": "question"
+          },
+          {
+            "role": "list",
+            "rect": {
+              "x": 328,
+              "y": 4764,
+              "w": 784,
+              "h": 56
+            },
+            "note": "question"
+          },
+          {
+            "role": "list",
+            "rect": {
+              "x": 328,
+              "y": 4832,
+              "w": 784,
+              "h": 56
+            },
+            "note": "question"
+          },
+          {
+            "role": "list",
+            "rect": {
+              "x": 328,
+              "y": 4900,
+              "w": 784,
+              "h": 56
+            },
+            "note": "question"
+          }
+        ],
+        "stretch": true
+      },
+      {
+        "type": "footer",
+        "name": "Footer",
+        "variant": "fat",
+        "rect": {
+          "x": 0,
+          "y": 5036,
+          "w": 1440,
+          "h": 344
+        },
+        "regions": [
+          {
+            "role": "logo",
+            "rect": {
+              "x": 160,
+              "y": 5100,
+              "w": 140,
+              "h": 36
+            }
+          },
+          {
+            "role": "form",
+            "rect": {
+              "x": 160,
+              "y": 5164,
+              "w": 244,
+              "h": 96
+            },
+            "note": "newsletter"
+          },
+          {
+            "role": "nav",
+            "rect": {
+              "x": 452,
+              "y": 5100,
+              "w": 390,
+              "h": 160
+            },
+            "note": "link column"
+          },
+          {
+            "role": "nav",
+            "rect": {
+              "x": 890,
+              "y": 5100,
+              "w": 390,
+              "h": 160
+            },
+            "note": "link column"
+          },
+          {
+            "role": "meta",
+            "rect": {
+              "x": 160,
+              "y": 5308,
+              "w": 360,
+              "h": 24
+            },
+            "note": "small print"
+          }
+        ],
+        "stretch": false
+      }
+    ],
+    "recipe": {
+      "seed": "5q6j5l05",
+      "goal": {
+        "id": "event",
+        "label": "Register for an event"
+      },
+      "timeBox": {
+        "id": "90m",
+        "label": "90 min",
+        "minutes": 90,
+        "maxSections": 5
+      },
+      "overrides": {
+        "layout.axis": "center"
+      }
+    }
+  }
+}

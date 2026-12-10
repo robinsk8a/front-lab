@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Studio Larsen · An independent bookshop with faith in people</title>
+  <meta name="description" content="Studio Larsen is a small independent bookshop in Copenhagen that ships worldwide. In a hurry? Tell us how long you've got and we'll hand you the right book.">
+  <meta name="theme-color" content="#f1f7ff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Convergence&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Keyboard-first: skip links are the very first tab stops -->
+  <nav class="skip" aria-label="Skip links">
+    <a href="#main">Skip to content</a>
+    <a href="#visit">Skip to opening hours and contact</a>
+  </nav>
+
+  <!-- Sprite: filled icons + abstract illustrations -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- icons (filled) -->
+      <symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1.1 5v5.1l3.6 2.1-.9 1.5L11 13V7z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 4a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.200-2.200a1 1 0 0 1 1-.25c1.100.37 2.300.57 3.600.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.300.2 2.500.6 3.600a1 1 0 0 1-.25 1z"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2.200c-1.700 0-3.100 3.400-3.100 7.800s1.400 7.800 3.100 7.800 3.100-3.400 3.100-7.800S13.700 4.200 12 4.200z"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v13H8a2 2 0 0 0-2 2zm0 17a2 2 0 0 1 2-2h12v3a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-8.500-5.300-8.500-11.200A4.800 4.800 0 0 1 12 7.100a4.800 4.800 0 0 1 8.500 2.700C20.500 15.700 12 21 12 21z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v.4l-10 6.600L2 6.400V6a1 1 0 0 1 1-1zM2 9l10 6.600L22 9v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 11h12.200l-5.100-5.100 1.400-1.400L20 12l-7.500 7.500-1.400-1.400 5.100-5.100H4z"/></symbol>
+
+      <!-- abstract illustrations -->
+      <symbol id="art-window" viewBox="0 0 600 400">
+        <rect width="600" height="400" class="f-tp"/>
+        <circle cx="440" cy="150" r="96" class="f-gold"/>
+        <path d="M0 290c90-60 190-60 300 0s200 40 300-20v130H0z" class="f-green"/>
+        <rect x="70" y="230" width="44" height="170" rx="8" class="f-primary"/>
+        <rect x="120" y="270" width="36" height="130" rx="8" class="f-pink"/>
+        <rect x="162" y="206" width="48" height="194" rx="8" class="f-text"/>
+        <rect x="216" y="262" width="38" height="138" rx="8" class="f-gold"/>
+        <rect x="260" y="240" width="42" height="160" rx="8" class="f-primary"/>
+      </symbol>
+      <symbol id="art-room" viewBox="0 0 600 400">
+        <rect width="600" height="400" class="f-tg"/>
+        <path d="M60 400V200a70 70 0 0 1 140 0v200z" class="f-primary"/>
+        <path d="M230 400V150a70 70 0 0 1 140 0v250z" class="f-pink"/>
+        <path d="M400 400V230a70 70 0 0 1 140 0v170z" class="f-gold"/>
+        <circle cx="300" cy="70" r="28" class="f-surface"/>
+        <circle cx="130" cy="205" r="22" class="f-surface"/>
+        <circle cx="470" cy="250" r="16" class="f-surface"/>
+      </symbol>
+      <symbol id="art-kids" viewBox="0 0 600 400">
+        <rect width="600" height="400" class="f-tpink"/>
+        <circle cx="150" cy="200" r="86" class="f-gold"/>
+        <path d="M300 110l116 200H184z" class="f-green"/>
+        <rect x="400" y="140" width="136" height="136" rx="30" class="f-primary" transform="rotate(12 468 208)"/>
+        <circle cx="480" cy="336" r="30" class="f-pink"/>
+        <circle cx="64" cy="340" r="22" class="f-text"/>
+      </symbol>
+      <symbol id="art-words" viewBox="0 0 600 400">
+        <rect width="600" height="400" class="f-tgold"/>
+        <rect x="50" y="50" width="120" height="84" rx="24" class="f-primary"/>
+        <rect x="190" y="50" width="120" height="84" rx="24" class="f-pink"/>
+        <rect x="330" y="50" width="120" height="84" rx="24" class="f-text"/>
+        <rect x="470" y="50" width="80" height="84" rx="24" class="f-green"/>
+        <rect x="50" y="158" width="80" height="84" rx="24" class="f-gold"/>
+        <rect x="150" y="158" width="160" height="84" rx="24" class="f-green"/>
+        <rect x="330" y="158" width="120" height="84" rx="24" class="f-primary"/>
+        <rect x="470" y="158" width="80" height="84" rx="24" class="f-pink"/>
+        <rect x="50" y="266" width="160" height="84" rx="24" class="f-pink"/>
+        <rect x="230" y="266" width="120" height="84" rx="24" class="f-gold"/>
+        <rect x="370" y="266" width="180" height="84" rx="24" class="f-primary"/>
+      </symbol>
+      <symbol id="art-bench" viewBox="0 0 600 400">
+        <rect width="600" height="400" class="f-tgold"/>
+        <circle cx="440" cy="150" r="112" class="f-green"/>
+        <rect x="426" y="240" width="28" height="130" rx="8" class="f-text"/>
+        <circle cx="90" cy="80" r="40" class="f-gold"/>
+        <rect x="90" y="262" width="320" height="28" rx="14" class="f-text"/>
+        <rect x="116" y="290" width="22" height="80" rx="8" class="f-text"/>
+        <rect x="362" y="290" width="22" height="80" rx="8" class="f-text"/>
+        <rect x="150" y="220" width="64" height="42" rx="8" class="f-pink"/>
+        <rect x="222" y="232" width="52" height="30" rx="8" class="f-primary"/>
+        <rect x="0" y="368" width="600" height="32" class="f-gold" opacity=".5"/>
+      </symbol>
+      <symbol id="art-reading" viewBox="0 0 600 400">
+        <rect width="600" height="400" class="f-tpink"/>
+        <circle cx="150" cy="215" r="36" class="f-primary"/><path d="M90 380a60 60 0 0 1 120 0z" class="f-primary"/>
+        <circle cx="300" cy="215" r="36" class="f-gold"/><path d="M240 380a60 60 0 0 1 120 0z" class="f-gold"/>
+        <circle cx="450" cy="215" r="36" class="f-green"/><path d="M390 380a60 60 0 0 1 120 0z" class="f-green"/>
+        <rect x="220" y="40" width="210" height="84" rx="42" class="f-surface"/>
+        <path d="M290 120l-8 40 40-40z" class="f-surface"/>
+        <circle cx="270" cy="82" r="8" class="f-text"/><circle cx="325" cy="82" r="8" class="f-text"/><circle cx="380" cy="82" r="8" class="f-text"/>
+      </symbol>
+      <symbol id="art-letters" viewBox="0 0 600 400">
+        <rect width="600" height="400" class="f-tgold"/>
+        <rect x="60" y="230" width="170" height="116" rx="20" class="f-primary"/>
+        <path d="M60 250l85 58 85-58" class="s-light"/>
+        <rect x="370" y="70" width="170" height="116" rx="20" class="f-pink"/>
+        <path d="M370 90l85 58 85-58" class="s-light"/>
+        <path d="M150 215C170 80 300 60 360 90" class="s-dash"/>
+        <circle cx="330" cy="300" r="26" class="f-green"/>
+        <circle cx="520" cy="300" r="14" class="f-text"/>
+      </symbol>
+      <symbol id="art-promise" viewBox="0 0 600 400">
+        <rect width="600" height="400" class="f-tg"/>
+        <path d="M300 340V170c-60-40-150-40-214 0v170c64-40 154-40 214 0z" class="f-primary"/>
+        <path d="M300 340V170c60-40 150-40 214 0v170c-64-40-154-40-214 0z" class="f-surface"/>
+        <path d="M300 128s-34-22-34-46a20 20 0 0 1 34-14 20 20 0 0 1 34 14c0 24-34 46-34 46z" class="f-pink"/>
+        <circle cx="90" cy="80" r="14" class="f-gold"/><circle cx="520" cy="70" r="20" class="f-gold"/><circle cx="560" cy="350" r="12" class="f-primary"/>
+      </symbol>
+      <symbol id="art-map" viewBox="0 0 627 400">
+        <rect width="627" height="400" class="f-tp"/>
+        <path d="M-20 300C120 240 200 330 330 280S520 170 660 200" class="s-water"/>
+        <rect x="30" y="30" width="170" height="110" rx="22" class="f-surface"/>
+        <rect x="224" y="30" width="110" height="110" rx="22" class="f-surface"/>
+        <rect x="358" y="30" width="240" height="90" rx="22" class="f-surface"/>
+        <rect x="30" y="164" width="120" height="70" rx="22" class="f-surface"/>
+        <circle cx="520" cy="200" r="48" class="f-tg" />
+        <rect x="260" y="164" width="160" height="60" rx="22" class="f-surface"/>
+        <rect x="40" y="340" width="220" height="44" rx="22" class="f-surface"/>
+        <rect x="380" y="320" width="200" height="60" rx="22" class="f-surface"/>
+        <path fill-rule="evenodd" d="M300 90a42 42 0 0 0-42 42c0 36 42 80 42 80s42-44 42-80a42 42 0 0 0-42-42zm0 24a18 18 0 1 1 0 36 18 18 0 0 1 0-36z" class="f-primary" transform="translate(14 22)"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- 1 · NAVIGATION (split) -->
+  <header class="nav">
+    <div class="wrap nav__bar">
+      <a class="logo" href="#top" aria-label="Studio Larsen, top of page">
+        <svg class="ico" aria-hidden="true"><use href="#i-book"/></svg>
+        <span>Studio Larsen</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <ul>
+          <li><a href="#today">Today</a></li>
+          <li><a href="#shelves">Shelves</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#promises">Promises</a></li>
+        </ul>
+      </nav>
+      <a class="btn nav__cta" href="#visit">Find us</a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <span id="top"></span>
+
+    <!-- 2 · BENTO GRID (opens the page: no hero, on purpose) -->
+    <section class="bento-section" id="today" aria-labelledby="h1">
+      <div class="wrap">
+        <h1 id="h1">A small bookshop that still believes in people.</h1>
+
+        <div class="bento">
+          <article class="card card--status c-a">
+            <svg class="ico ico--lg" aria-hidden="true"><use href="#i-clock"/></svg>
+            <p class="kicker">Today</p>
+            <h2 id="open-status">Open 10:00–19:00</h2>
+            <p class="muted" id="open-sub">Mon–Sat 10–19 · Sun 11–17</p>
+          </article>
+
+          <article class="card c-b">
+            <p class="kicker">This week’s pick</p>
+            <h2>The Quiet Optimists, by Ida Brandt</h2>
+            <p class="muted">Mette’s note: short chapters, ideal for a train. Ask for it by name.</p>
+          </article>
+
+          <article class="card card--primary c-c">
+            <svg class="ico ico--lg" aria-hidden="true"><use href="#i-heart"/></svg>
+            <p class="kicker">Pay it forward</p>
+            <h2>Buy a book for someone you’ll never meet.</h2>
+            <p>We pass it on to a school library, a hospital ward or a ferry crossing. You’ll get a postcard when it lands.</p>
+            <a class="link" href="#promises">How it works <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <svg class="card__art" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#art-promise" width="600" height="400"/></svg>
+          </article>
+
+          <article class="card c-d">
+            <svg class="ico ico--lg" aria-hidden="true"><use href="#i-globe"/></svg>
+            <h2>We ship worldwide</h2>
+            <p class="muted">Three to seven days to most places. Plain paper, no plastic.</p>
+          </article>
+
+          <article class="card c-e">
+            <svg class="ico ico--lg" aria-hidden="true"><use href="#i-book"/></svg>
+            <h2>14 languages</h2>
+            <p class="muted">Danish, English, Arabic, Tamil and ten more.</p>
+          </article>
+
+          <article class="card card--wide c-f">
+            <div>
+              <p class="kicker">Short on time?</p>
+              <h2>Tell us how long you’ve got.</h2>
+              <p class="muted">Give us your flight or train time. We’ll put the right book in your hands in five minutes.</p>
+            </div>
+            <a class="btn" href="#visit">Ask a bookseller</a>
+          </article>
+
+          <article class="card card--dark c-g">
+            <svg class="ico ico--lg" aria-hidden="true"><use href="#i-phone"/></svg>
+            <h2>Call the shop</h2>
+            <a class="link" href="tel:+4500000000">+45 00 00 00 00</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · GALLERY (large thumbs) -->
+    <section class="section" id="shelves" aria-labelledby="gal-title">
+      <div class="wrap">
+        <h2 class="section__title" id="gal-title">Shelves we’re proud of</h2>
+        <div class="gallery">
+          <figure class="gallery__featured">
+            <svg class="art" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of the Small Hopes window"><use href="#art-window" width="600" height="400"/></svg>
+            <figcaption id="gal-caption"><strong>Small hopes</strong> The spring window: stories where something small turns out to matter.</figcaption>
+          </figure>
+          <div class="gallery__thumbs" role="group" aria-label="Choose a shelf to see it larger">
+            <button class="thumb" type="button" aria-pressed="true" data-title="Small hopes" data-text="The spring window: stories where something small turns out to matter.">
+              <svg class="art" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#art-window" width="600" height="400"/></svg>
+              <span class="thumb__label">Small hopes</span>
+            </button>
+            <button class="thumb" type="button" aria-pressed="false" data-title="The reading room" data-text="Four armchairs, one lamp, no phones. Stay as long as the rain does.">
+              <svg class="art" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#art-room" width="600" height="400"/></svg>
+              <span class="thumb__label">Reading room</span>
+            </button>
+            <button class="thumb" type="button" aria-pressed="false" data-title="The kids’ floor" data-text="Low shelves, loud laughter, and a rule that every child leaves with a book.">
+              <svg class="art" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#art-kids" width="600" height="400"/></svg>
+              <span class="thumb__label">Kids’ floor</span>
+            </button>
+            <button class="thumb" type="button" aria-pressed="false" data-title="The translations wall" data-text="Fourteen languages side by side, arranged by who you might become friends with.">
+              <svg class="art" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#art-words" width="600" height="400"/></svg>
+              <span class="thumb__label">Translations</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · ALTERNATING FEATURES (zigzag) -->
+    <section class="section section--tint" id="projects" aria-labelledby="proj-title">
+      <div class="wrap">
+        <h2 class="section__title" id="proj-title">Things we make with our neighbours</h2>
+        <div class="zigzag">
+          <article class="feature">
+            <svg class="art" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a bench with books under a tree"><use href="#art-bench" width="600" height="400"/></svg>
+            <div class="feature__body">
+              <h3>The Lending Benches</h3>
+              <p>Eleven benches around Nørrebro, each with a box of books. Take one, leave one, or just sit. A neighbour restocks every Friday.</p>
+              <a class="link" href="#visit">Ask about a bench <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="feature">
+            <svg class="art" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of three people and a speech bubble"><use href="#art-reading" width="600" height="400"/></svg>
+            <div class="feature__body">
+              <h3>Sunday readings</h3>
+              <p>Every week someone reads aloud in their own language, and a friend translates on the spot. It’s imperfect and lovely. Free, with coffee.</p>
+              <a class="link" href="#visit">Join a reading <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="feature">
+            <svg class="art" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of two envelopes joined by a dotted line"><use href="#art-letters" width="600" height="400"/></svg>
+            <div class="feature__body">
+              <h3>Letters abroad</h3>
+              <p>We’re twinned with twenty independent shops across the world. Each month we swap a parcel of favourites, with a handwritten note inside.</p>
+              <a class="link" href="#visit">Start a swap <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · ALTERNATING FEATURES (sticky) -->
+    <section class="section" id="promises" aria-labelledby="prom-title">
+      <div class="wrap">
+        <h2 class="section__title" id="prom-title">Four small promises</h2>
+        <div class="sticky">
+          <svg class="art sticky__media" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of an open book with a heart above it"><use href="#art-promise" width="600" height="400"/></svg>
+          <ol class="sticky__list">
+            <li><span class="num" aria-hidden="true">1</span><div><h3>Fair prices, always</h3><p>We never mark up for tourists. The price on the shelf is the price for everyone.</p></div></li>
+            <li><span class="num" aria-hidden="true">2</span><div><h3>Someone has read it</h3><p>Every book on our tables was read by one of us. If we haven’t, we’ll tell you.</p></div></li>
+            <li><span class="num" aria-hidden="true">3</span><div><h3>One in ten goes forward</h3><p>A tenth of every sale buys books for school libraries, wards and ferries.</p></div></li>
+            <li><span class="num" aria-hidden="true">4</span><div><h3>Plain paper, no plastic</h3><p>Wrapped in recycled paper and string. Posted the same way, anywhere on Earth.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 · CONTENT BLOCK (pull-quote). Break: invert-density, the one airy section -->
+    <section class="section section--airy" aria-labelledby="why-title">
+      <div class="wrap">
+        <h2 class="section__title" id="why-title">Why we bother</h2>
+        <div class="prose">
+          <p>People ask why anyone opens a bookshop now. We tell them the truth: because we keep meeting people who are kind, curious and a little tired, and a good book can make a hard week lighter.</p>
+          <blockquote class="pullquote">
+            <p>Hope isn’t something you have. It’s something you do, together, a little at a time.</p>
+            <footer>Mette Larsen, founder</footer>
+          </blockquote>
+          <p>So we keep the lights on, the kettle warm and the door open. If you’re passing through, come in and stay a while, or tell us how long you’ve got, and we’ll make it count.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 · CONTACT (map + form) -->
+    <section class="section section--tint contact" id="visit" aria-labelledby="visit-title">
+      <div class="wrap contact__grid">
+        <figure class="contact__map">
+          <svg class="art" viewBox="0 0 627 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Simplified map: Studio Larsen sits two streets from the canal in Nørrebro, Copenhagen"><use href="#art-map" width="627" height="400"/></svg>
+          <figcaption><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg> Kornblomstvej 14, 2200 København N · five minutes from Nørrebro station</figcaption>
+        </figure>
+        <div class="contact__side">
+          <h2 class="section__title" id="visit-title">Come in, or write to us</h2>
+          <p class="muted">Opening hours: Mon–Sat 10–19, Sun 11–17. We reply to every message, usually within the hour.</p>
+          <form class="form" id="contact-form" novalidate>
+            <div class="field">
+              <label for="f-name">Your name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="f-msg">How long have you got, and what do you like?</label>
+              <textarea id="f-msg" name="message" rows="3" required></textarea>
+            </div>
+            <button class="btn" type="submit">Send <svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg></button>
+            <p class="form__status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8 · FOOTER (oversized wordmark) -->
+  <footer class="footer">
+    <div class="wrap">
+      <nav aria-label="Footer">
+        <ul class="footer__nav">
+          <li><a href="#today">Today</a></li>
+          <li><a href="#shelves">Shelves</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#promises">Promises</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+      </nav>
+      <p class="footer__wordmark" aria-hidden="true">Studio Larsen</p>
+      <p class="footer__meta">© 2026 Studio Larsen · Fictional client, made up for practice. Not a real business.</p>
+    </div>
+  </footer>
+</body>
+</html>

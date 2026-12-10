@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Electric Sparrow · The neighborhood bakery next door to campus</title>
+  <meta name="description" content="Electric Sparrow is the neighborhood bakery two minutes from Marlow College. Join us for Finals Fuel Night on 15 December: free seats, warm bread, zero judgment.">
+  <meta name="theme-color" content="#12161c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kalnia:wght@400&family=Instrument+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Outline icons + art -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-nav" viewBox="0 0 24 24"><path d="M3 11 21 3l-8 18-2-8z"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="4"/><path d="M8 3v4M16 3v4M3 10h18"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.100 7-12a7 7 0 0 0-14 0c0 5.900 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="m3.500 7.500 8.500 6 8.500-6"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 5 14h6l-1 8 8-12h-6z"/></symbol>
+
+      <!-- Bakes (side view, puffy). Used on the game cards. -->
+      <symbol id="p-loaf" viewBox="0 0 48 48"><path class="pf" d="M8 34V26C4 26 3 14 14 13C17 6 31 6 34 13C45 14 44 26 40 26V34Q40 38 36 38H12Q8 38 8 34Z"/><path class="pd" d="M16 20q4-3 8-2M26 17q4-1 7 2"/></symbol>
+      <symbol id="p-croissant" viewBox="0 0 48 48">
+        <ellipse class="pf" cx="10" cy="31" rx="5" ry="3.5" transform="rotate(-50 10 31)"/><ellipse class="pf" cx="38" cy="31" rx="5" ry="3.5" transform="rotate(50 38 31)"/>
+        <ellipse class="pf" cx="14" cy="24" rx="7" ry="9.5" transform="rotate(-32 14 24)"/><ellipse class="pf" cx="34" cy="24" rx="7" ry="9.5" transform="rotate(32 34 24)"/>
+        <ellipse class="pf" cx="24" cy="20" rx="9" ry="11.5"/><path class="pd" d="M18 14q6 3 12 0M17 21q7 3 14 0"/>
+      </symbol>
+      <symbol id="p-cookie" viewBox="0 0 48 48"><circle class="pf" cx="24" cy="24" r="15"/><circle class="pc" cx="19" cy="19" r="2.4"/><circle class="pc" cx="29" cy="22" r="2.4"/><circle class="pc" cx="22" cy="30" r="2.4"/><circle class="pc" cx="31" cy="31" r="1.8"/></symbol>
+      <symbol id="p-roll" viewBox="0 0 48 48"><circle class="pf" cx="24" cy="24" r="16"/><path class="pd" d="M24 24c0-2 3-2 3 0s-2 5-6 4-6-6-3-10 9-5 13-1 4 10 1 13"/></symbol>
+      <symbol id="p-baguette" viewBox="0 0 48 48"><g transform="rotate(-30 24 24)"><rect class="pf" x="2" y="18" width="44" height="12" rx="6"/><path class="pd" d="M12 19.500l3.500 9M22 19.500l3.500 9M32 19.500l3.500 9"/></g></symbol>
+      <symbol id="p-muffin" viewBox="0 0 48 48"><path class="pf" d="M10 24C6 12 16 6 24 8C32 6 42 12 38 24Z"/><path class="pw" d="M11 24H37L34 40H14Z"/><path class="pd" d="M18 25l1 14M24 25v14M30 25l-1 14"/></symbol>
+
+      <!-- Placeholder "photography": swap for real photos in assets/img/ -->
+      <symbol id="art-sparrow" viewBox="0 0 220 170">
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+          <path class="neon-a" d="M40 102C40 62 80 42 116 54c26 8 36 28 36 48 0 30-40 42-70 38-26-4-42-18-42-38z"/>
+          <circle class="neon-a" cx="128" cy="52" r="24"/>
+          <path class="neon-a" d="M151 46l26 8-26 8"/>
+          <path class="neon-b" d="M62 98c16-22 46-20 62-4-16 16-44 20-62 4z"/>
+          <path class="neon-a" d="M44 112 8 136M48 120 20 150M86 140l-3 18M106 140l3 18"/>
+          <path class="neon-c" d="M178 14l-18 28h14l-14 30"/>
+        </g>
+        <circle class="neon-fill" cx="136" cy="46" r="3.500"/>
+      </symbol>
+      <symbol id="art-map" viewBox="0 0 244 220">
+        <rect width="244" height="220" rx="20" class="map-bg"/>
+        <g class="map-lines"><path d="M0 60h244M0 120h244M0 180h244M60 0v220M130 0v220M200 0v220"/></g>
+        <rect x="16" y="14" width="86" height="40" rx="12" class="map-block"/>
+        <text x="59" y="39" text-anchor="middle" class="map-text">COLLEGE</text>
+        <path d="M59 56v64h120v50" class="map-route"/>
+        <circle cx="59" cy="56" r="6" class="map-dot"/>
+        <path d="M179 140a15 15 0 0 1 15 15c0 14-15 28-15 28s-15-14-15-28a15 15 0 0 1 15-15z" class="map-pin"/>
+        <circle cx="179" cy="155" r="5" class="map-dot2"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- 1 · NAV (hidden menu) -->
+  <header class="nav">
+    <div class="wrap nav__bar">
+      <a class="logo" href="#top" aria-label="Electric Sparrow, top of page">
+        <svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg>
+        <span>Electric Sparrow</span>
+      </a>
+      <div class="nav__actions">
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
+          <svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg><span>Menu</span>
+        </button>
+        <a class="btn btn--sm" href="#find" data-directions>
+          <svg class="ico" aria-hidden="true"><use href="#i-nav"/></svg> Get directions
+        </a>
+      </div>
+    </div>
+    <nav class="menu" id="menu" aria-label="Primary" hidden>
+      <ul class="wrap">
+        <li><a href="#game">Play and win</a></li>
+        <li><a href="#night">The night</a></li>
+        <li><a href="#find">Find us</a></li>
+        <li><a href="#pricing">Pick a seat</a></li>
+        <li><a href="#faq">Questions</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <span id="top"></span>
+
+    <!-- 2 · HERO (bleed) -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__inner">
+        <p class="chip"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg> Finals Fuel Night · Tue 15 Dec · 6 pm to midnight</p>
+        <h1 id="hero-title">Finals are coming. Bring your appetite.</h1>
+        <p class="lede">Hey, welcome to Electric Sparrow, the neighborhood bakery next door to Marlow College. Never heard of us? Fair. Come study in our warm, loud, slightly floury room and we’ll sort the rest out.</p>
+        <div class="actions">
+          <button class="btn" type="button" data-open-rsvp>Save my seat <svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></button>
+          <a class="btn btn--ghost" href="#find" data-directions><svg class="ico" aria-hidden="true"><use href="#i-nav"/></svg> Get directions</a>
+        </div>
+        <p class="fine" id="countdown">Free for students. Seats are limited, carbs are not.</p>
+      </div>
+      <figure class="hero__media" role="img" aria-label="Placeholder photograph: a neon sparrow sign glowing over a bakery counter">
+        <svg viewBox="0 0 1440 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="1440" height="480" class="hm-bg"/>
+          <g class="hm-lines"><path d="M0 60h1440M0 120h1440M0 180h1440M0 240h1440M0 300h1440M0 360h1440M0 420h1440"/></g>
+          <g class="hm-rack"><rect x="130" y="270" width="1180" height="14" rx="7"/><rect x="130" y="364" width="1180" height="14" rx="7"/></g>
+          <g class="hm-loaves">
+            <ellipse cx="220" cy="256" rx="62" ry="26"/><ellipse cx="350" cy="256" rx="54" ry="22"/><ellipse cx="460" cy="256" rx="62" ry="26"/>
+            <ellipse cx="980" cy="256" rx="62" ry="26"/><ellipse cx="1110" cy="256" rx="54" ry="22"/><ellipse cx="1220" cy="256" rx="62" ry="26"/>
+            <ellipse cx="260" cy="350" rx="58" ry="22"/><ellipse cx="400" cy="350" rx="58" ry="22"/>
+            <ellipse cx="1040" cy="350" rx="58" ry="22"/><ellipse cx="1180" cy="350" rx="58" ry="22"/>
+          </g>
+          <svg x="570" y="60" width="300" height="232" viewBox="0 0 220 170" class="hm-sign"><use href="#art-sparrow"/></svg>
+        </svg>
+        <figcaption class="sr-only">Placeholder image</figcaption>
+      </figure>
+    </section>
+
+    <!-- 3 · CARD GAME (replaces the team grid) -->
+    <section class="section" id="game" aria-labelledby="game-title">
+      <div class="wrap">
+        <h2 class="section__title section__title--tight" id="game-title">Match the bakes, win your first bite</h2>
+        <p class="tagline">Find all six pairs in 12 moves or fewer and your first order is 15% off.</p>
+        <div class="hud">
+          <p>Moves <strong id="g-moves">0</strong>/12</p>
+          <p>Pairs <strong id="g-pairs">0</strong>/6</p>
+          <button class="btn btn--ghost btn--sm" type="button" id="g-reset">Shuffle</button>
+        </div>
+        <div class="board" id="board" role="group" aria-label="Bread card game: twelve cards, six pairs"></div>
+        <p class="sr-only" id="g-status" role="status" aria-live="polite"></p>
+
+        <div class="result" id="g-win" hidden>
+          <h3 tabindex="-1">You won! 15% off your first order.</h3>
+          <p>Show this code at the counter. One per person, while the ovens are warm.</p>
+          <p class="code"><code id="g-code">FIRSTBITE15</code> <button class="btn btn--sm btn--ghost" type="button" id="g-copy">Copy code</button></p>
+          <div class="actions">
+            <a class="btn" href="#find" data-directions><svg class="ico" aria-hidden="true"><use href="#i-nav"/></svg> Get directions</a>
+            <button class="btn btn--ghost" type="button" data-open-rsvp>Save my seat</button>
+          </div>
+        </div>
+        <div class="result" id="g-lose" hidden>
+          <h3 tabindex="-1">So close.</h3>
+          <p>The bread won this round. Shuffle and go again, it’s free.</p>
+          <button class="btn" type="button" id="g-again">Play again</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · STATS (the only section with light cards) -->
+    <section class="section section--lines" aria-labelledby="stats-title">
+      <div class="wrap">
+        <h2 class="section__title section__title--tight" id="stats-title">The numbers (we counted)</h2>
+        <p class="tagline">Warm bread, fair prices, two minutes from your lecture hall.</p>
+        <dl class="stats">
+          <div><dt>walk from Marlow’s east gate</dt><dd>2 min</dd></div>
+          <div><dt>study outlets, all of them working</dt><dd>37</dd></div>
+          <div><dt>cinnamon rolls last finals week</dt><dd>1,200</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 5 · TIMELINE -->
+    <section class="section" id="night" aria-labelledby="night-title">
+      <div class="wrap">
+        <h2 class="section__title" id="night-title">Finals Fuel Night, hour by hour</h2>
+        <ol class="timeline">
+          <li><time datetime="2026-12-15T18:00">Tue 15 Dec · 6 pm</time><h3>Doors and first tray</h3><p>Grab a seat. The bread is still too hot to touch.</p></li>
+          <li><time datetime="2026-12-15T20:00">8 pm</time><h3>Sourdough speed-dating</h3><p>Ten minutes each. No pressure, lots of crust.</p></li>
+          <li><time datetime="2026-12-15T22:00">10 pm</time><h3>The quiet hour</h3><p>Enforced by muffins. Whisper if you must.</p></li>
+          <li><time datetime="2026-12-16T00:00">Midnight</time><h3>Last tray</h3><p>Free for anyone still standing. Or sitting. Or asleep on a coat.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6 · CONTENT (sidebar) · repeat 1 -->
+    <section class="section section--surface" id="find" aria-labelledby="find-title">
+      <div class="wrap">
+        <div class="side">
+          <div class="side__main">
+            <h2 class="section__title" id="find-title">Easy to find. Hard to leave.</h2>
+            <p>We’re at 12 Campus Row, right across from Marlow College’s east gate. Walk out of the library, turn left, follow the smell of butter. You can’t miss us, and honestly, you won’t want to.</p>
+            <p>We open at 6 am for the early lecture crowd and stay open until midnight for everyone else. There’s a bike rack, a very good radiator and a table with your name on it.</p>
+            <a class="btn" href="#find" data-directions><svg class="ico" aria-hidden="true"><use href="#i-nav"/></svg> Get directions</a>
+          </div>
+          <aside class="side__aside" aria-label="Where and when">
+            <svg class="map" viewBox="0 0 244 220" role="img" aria-label="Simplified map: a short route from the college gate to Electric Sparrow"><use href="#art-map"/></svg>
+            <p class="meta"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg> 12 Campus Row</p>
+            <p class="meta"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg> Daily 6 am – midnight</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 · CONTENT (manuscript) · repeat 2 -->
+    <section class="section" aria-labelledby="story-title">
+      <div class="wrap">
+        <h2 class="section__title" id="story-title">Why a bakery, why you</h2>
+        <div class="prose">
+          <p>Rosa started Electric Sparrow with one oven and a strong opinion about breakfast. The name comes from the first morning the power cut out, and a sparrow flew in anyway and stole a croissant. We took it as a sign.</p>
+          <p>Students taught us the rest. Nobody sits at a desk for twelve hours on willpower alone. So we made the place we’d have wanted: warm, cheap, loud enough to feel alive, quiet enough to finish the essay.</p>
+          <p>You don’t have to buy anything big. You don’t have to be good at coffee. You just have to show up, and we’ll do the baking.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 · PRICING (table) -->
+    <section class="section section--lines" id="pricing" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <h2 class="section__title" id="pricing-title">Pick your seat</h2>
+        <table class="table">
+          <caption class="sr-only">Seat options for Finals Fuel Night</caption>
+          <thead><tr><th scope="col">Pass</th><th scope="col">What you get</th><th scope="col">Price</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Study seat</th><td data-label="What you get">One seat, one outlet, free tap water, the quiet hour.</td><td data-label="Price"><strong>Free</strong></td></tr>
+            <tr><th scope="row">Fuel pass</th><td data-label="What you get">Your seat, bottomless drip coffee and two bakes of your choice.</td><td data-label="Price"><strong>$8</strong></td></tr>
+            <tr><th scope="row">Squad table</th><td data-label="What you get">Four seats, a big table and a shared tray of whatever’s fresh.</td><td data-label="Price"><strong>$24</strong></td></tr>
+          </tbody>
+        </table>
+        <div class="center"><button class="btn" type="button" data-open-rsvp>Register now <svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></button></div>
+      </div>
+    </section>
+
+    <!-- 9 · FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <h2 class="section__title" id="faq-title">Questions you were too polite to ask</h2>
+        <div class="faq">
+          <details><summary>Do I have to be a Marlow student?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Nope. Students get the best seats and the best prices, but anyone can come. Bring your own deadline.</p></details>
+          <details><summary>Do I have to buy something?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>The study seat is free, always. We’ll still gently mention the cinnamon rolls.</p></details>
+          <details><summary>Is the Wi-Fi any good?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>It’s better than the library’s. Bo guards the password and will give it to you if you say please.</p></details>
+          <details><summary>Can I bring a group?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Yes. Book the squad table for four, or register each person and tell us who you’re with.</p></details>
+          <details><summary>What about vegan or gluten-free?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>We bake vegan every day and gluten-free on request. Tell us in the registration form and Tom will sort it.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10 · FOOTER (fat) -->
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <a class="logo" href="#top" aria-label="Electric Sparrow, back to top"><svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg><span>Electric Sparrow</span></a>
+        <form class="news" id="news-form" novalidate>
+          <label for="news-email">Join the crumb list: one email a week, mostly bread.</label>
+          <div class="news__row">
+            <input id="news-email" name="email" type="email" autocomplete="email" placeholder="you@student.edu" required>
+            <button class="btn btn--sm" type="submit">Join</button>
+          </div>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <nav class="footer__col" aria-label="Visit">
+        <h2 class="footer__h">Visit</h2>
+        <ul>
+          <li><a href="#find" data-directions>Get directions</a></li>
+          <li><a href="#find">Opening hours</a></li>
+          <li><a href="#night">Finals Fuel Night</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-label="The bakery">
+        <h2 class="footer__h">The bakery</h2>
+        <ul>
+          <li><a href="#game">Play and win</a></li>
+          <li><a href="#pricing">Pick a seat</a></li>
+          <li><a href="#faq">Questions</a></li>
+        </ul>
+      </nav>
+      <p class="footer__meta">© 2026 Electric Sparrow · Fictional client, made up for practice. Not a real business.</p>
+    </div>
+  </footer>
+
+  <!-- Registration dialog (native <dialog>: focus trap, Esc, backdrop) -->
+  <dialog class="dialog" id="rsvp" aria-labelledby="rsvp-title">
+    <div class="dialog__body">
+      <button class="dialog__close" type="button" aria-label="Close registration" data-close-rsvp><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <div id="rsvp-form-wrap">
+        <p class="chip"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg> Tue 15 Dec · 6 pm to midnight</p>
+        <h2 id="rsvp-title">Save my seat</h2>
+        <form class="form" id="rsvp-form" novalidate>
+          <div class="field"><label for="r-name">Your name</label><input id="r-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="r-email">Email</label><input id="r-email" name="email" type="email" autocomplete="email" required></div>
+          <fieldset class="field">
+            <legend>Which seat?</legend>
+            <label class="radio"><input type="radio" name="pass" value="Study seat" checked> Study seat <span>Free</span></label>
+            <label class="radio"><input type="radio" name="pass" value="Fuel pass"> Fuel pass <span>$8</span></label>
+            <label class="radio"><input type="radio" name="pass" value="Squad table"> Squad table <span>$24</span></label>
+          </fieldset>
+          <div class="field"><label for="r-diet">Dietary needs <span class="opt">(optional)</span></label><input id="r-diet" name="diet" type="text"></div>
+          <button class="btn" type="submit">Register me</button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <div id="rsvp-done" hidden>
+        <h2>You’re in, <span id="rsvp-who"></span>.</h2>
+        <p>Your <strong id="rsvp-pass"></strong> is saved for Tuesday 15 December. A confirmation is on its way. Now, how do you get here?</p>
+        <div class="actions">
+          <a class="btn" href="#find" data-directions><svg class="ico" aria-hidden="true"><use href="#i-nav"/></svg> Get directions</a>
+          <button class="btn btn--ghost" type="button" data-close-rsvp>Close</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
